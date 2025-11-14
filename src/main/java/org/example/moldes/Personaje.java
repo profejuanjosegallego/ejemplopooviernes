@@ -3,7 +3,7 @@ package org.example.moldes;
 public class Personaje {
 
     //ATRIBUTOS (VARIABLES)
-    private String nombre;
+    String nombre;
     String colorOjos;
     String colorPelo;
     Integer fuerza;
